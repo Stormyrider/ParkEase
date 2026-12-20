@@ -753,4 +753,4 @@ The checkout logic itself does **not** need to be modified, which is the Open/Cl
 
 ## Author & Context
 
-Built by **Muhammad Bin Ismail** as a **Software Design & Architecture** course project to demonstrate the Singleton, Strategy, and Facade design patterns in a complete, runnable full-stack application.
+Built by **Ahmed Ghazali** as a **Software Design & Architecture** course project to demonstrate the Singleton, Strategy, and Facade design patterns in a complete, runnable full-stack application.
